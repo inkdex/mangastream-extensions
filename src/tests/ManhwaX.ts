@@ -10,7 +10,9 @@ import { TestSuite, registerDefaultTests } from "./suite.js";
 
 export async function runTests(logger: TestLogger) {
   const suite = new TestSuite("ManhwaX tests", logger);
-  registerDefaultTests(suite, ManhwaX, sourceInfo);
+  registerDefaultTests(suite, ManhwaX, sourceInfo, {
+    searchResultsProviding: { getSearchResults: [{ title: "one" }, undefined, undefined] },
+  });
 
   await suite.run();
 }
