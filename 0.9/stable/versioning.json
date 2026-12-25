@@ -1,8 +1,8 @@
 {
-  "buildTime": "2026-12-25T19:52:50.734Z",
+  "buildTime": "2026-12-25T20:01:52.159Z",
   "builtWith": {
-    "toolchain": "1.0.0-alpha.92",
-    "types": "1.0.0-alpha.92"
+    "toolchain": "1.0.0-alpha.95",
+    "types": "1.0.0-alpha.95"
   },
   "repository": {
     "name": "MangaStream Extensions (0.9)",
